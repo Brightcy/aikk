@@ -1,0 +1,21 @@
+@font-face {
+	font-family: "huakangliheijin";
+	src: url("@/assets/font/huakangliheijin.ttc") format("woff2");
+	font-display: swap; /* 定义字体加载策略 */
+}
+@font-face {
+	font-family: "youshebiaotihei";
+	src: url("@/assets/font/youshebiaotihei.ttf") format("truetype");
+}
+@font-face {
+	font-family: "syht";
+	src: url("@/assets/font/syht2.otf") format("truetype");
+}
+@font-face {
+	font-family: "dfgbzy7";
+	src: url("@/assets/font/dfgbzy7.ttc") format("truetype");
+}
+@font-face {
+	font-family: "din";
+	src: url("@/assets/font/din-bold-2.ttf") format("truetype");
+}

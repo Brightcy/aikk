@@ -1,0 +1,53 @@
+/* 淘宝css格式化 */
+:root, html {font-size: 5.208vw; font-family: "syht",system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif; font-display: auto; color: #fff; cursor: default; background-color: #000a3d;}
+body, h1, h2, h3, h4, h5, h6, hr, p, blockquote, dl, dt, dd, ul, ol, li, pre, form, fieldset, legend, button, input, textarea, th, td { margin: 0; padding: 0; }
+body, button, input, select, textarea { font: 12px/1.5tahoma, arial, \5b8b\4f53; }
+h1, h2, h3, h4, h5, h6 { font-size: 100%; }
+address, cite, dfn, em, var { font-style: normal; }
+code, kbd, pre, samp { font-family: couriernew, courier, monospace; }
+small { font-size: 12px; }
+ul, ol { list-style: none; }
+a { text-decoration: none !important; color: #333; }
+a:hover { text-decoration: underline; }
+sup { vertical-align: text-top; }
+sub { vertical-align: text-bottom; }
+legend { color: #000; }
+fieldset, img { border: 0; }
+button, input, select, textarea { font-size: 100%; }
+table { border-collapse: collapse; border-spacing: 0; }
+
+
+.el-message-warning{
+    background: rgb(2, 45, 99,0.7) !important;
+    box-shadow: inset 0 0 8px 3px rgb(22, 204, 237,0.7); /* 内发光效果 */
+    border: 0 !important;
+    .el-message__content{
+        color: #16cced !important;
+
+    }
+}
+.el-message-success{
+    background: rgb(2, 45, 99,0.7) !important;
+    box-shadow: inset 0 0 8px 3px rgba(129, 206, 110, 0.7); /* 内发光效果 */
+    border: 0 !important;
+}
+
+.el-message-error{
+    background: rgb(2, 45, 99,0.7) !important;
+    box-shadow: inset 0 0 8px 3px rgba(238, 127, 127, 0.7); /* 内发光效果 */
+    border: 0 !important;
+}
+
+/*element-puls*/
+.el-input{
+    --el-input-hover-border-color:rgb(0,0,0,0) !important;
+}
+.el-form-item__content{
+    height: 100%;
+}
+
+/*防止弹窗*/
+.el-popup-parent--hidden{
+    width:100%  !important;
+}
+
